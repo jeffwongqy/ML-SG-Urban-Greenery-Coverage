@@ -49,4 +49,4 @@ if submitted:
         predicted_greenery_coverage = extra_trees_regressor.predict(input_data_scaled)
         
     st.write("**03 - Prediction Result**")
-    st.metric(label = "PREDICTED GREENERY COVERAGE", value = "{:.2f}%".format(float(predicted_greenery_coverage)))
+    st.metric(label = "PREDICTED GREENERY COVERAGE", value = "{:.2f}%".format(float(predicted_greenery_coverage[0])))
