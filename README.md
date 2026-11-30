@@ -5,4 +5,4 @@
 
 
 
-Live App: https://ml-sg-urban-greenery-coverage.streamlit.app/
+Live Predictor App: https://ml-sg-urban-greenery-coverage.streamlit.app/
