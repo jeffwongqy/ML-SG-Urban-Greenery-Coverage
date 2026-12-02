@@ -54,3 +54,21 @@ Based on the statistical results, five numerical features demonstrated statistic
 - Planning area and land area were excluded because their p-values exceeded the 0.05 significance threshold.
 
 Although distance to the nearest park was not statistically significant, it was retained in the dataset according to the implemented code. Therefore, the final dataset contained six independent variables for model training.
+
+
+## 4. Train-Test Split
+
+The dataset was divided into training and testing sets using an 80:20 ratio.
+
+
+
+
+
+An 80:20 split was selected to provide sufficient observations for model training while reserving an independent portion of the dataset for performance evaluation.
+
+The 400 training observations allow the models to learn patterns and relationships between the independent variables and greenery coverage percentage. The remaining 100 observations are used to evaluate how accurately the trained models predict unseen data.
+
+The following parameters were applied:
+- test_size = 0.2: Allocates 20% of the observations to the testing set.
+- shuffle = True: Randomly shuffles the observations before splitting to reduce ordering bias.
+- random_state = 42: Ensures reproducibility by maintaining the same train-test split whenever the code is executed.
