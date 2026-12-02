@@ -25,16 +25,32 @@ Statistical methods were applied to identify meaningful relationships between th
 Using statistical tests before model training helps reduce unnecessary features, improve model interpretability, and provide statistical evidence of whether a relationship exists between a predictor and the target variable.
 
 Two statistical methods were used:
-### 1. Pearson Correlation Test
+#### 1. Pearson Correlation Test
 
 Pearson correlation was used to measure the strength and direction of the linear relationship between numerical independent variables and greenery coverage percentage.
 
 The correlation coefficient (r) indicates the strength and direction of the relationship, while the p-value determines whether the observed relationship is statistically significant.
 
-### 2. One-Way ANOVA Test
+#### 2. One-Way ANOVA Test
 One-way ANOVA was used to examine whether greenery coverage percentage differed significantly across the different planning areas.
 
 This test was appropriate because planning area is a categorical variable containing multiple groups.
 
 A significance level of 5% (p-value < 0.05) was applied. Features with p-values below 0.05 were considered statistically significant.
 
+### 3.1 Statistical Feature Selection Results
+
+
+
+
+
+### 3.2 Interpretation of Feature Selection
+Based on the statistical results, five numerical features demonstrated statistically significant relationships with greenery coverage percentage.
+- Building Density: A negative correlation indicates that areas with higher building density tend to have lower greenery coverage.
+- Population Density: A weak negative correlation suggests that areas with higher population density may have slightly lower greenery coverage.
+- Number of Parks: A strong positive correlation indicates that areas with more parks generally have higher greenery coverage.
+- Nearby Park Area: A positive correlation suggests that larger nearby park areas are associated with greater greenery coverage.
+- Road Density: A negative correlation indicates that areas with higher road density tend to have lower greenery coverage.
+- Planning area and land area were excluded because their p-values exceeded the 0.05 significance threshold.
+
+Although distance to the nearest park was not statistically significant, it was retained in the dataset according to the implemented code. Therefore, the final dataset contained six independent variables for model training.
