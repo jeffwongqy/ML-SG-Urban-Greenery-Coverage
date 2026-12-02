@@ -85,3 +85,13 @@ The scaler was fitted using the training dataset and subsequently applied to the
 This approach prevents data leakage because information from the testing dataset is not used when calculating the scaling parameters.
 
 Although tree-based models generally do not require feature standardisation because their splitting decisions are based on feature thresholds, RobustScaler was retained to maintain a consistent preprocessing pipeline across all four models.
+
+
+
+## 6. Model Training and Hyperparameter Optimisation
+
+Four tree-based regression algorithms were trained using GridSearchCV.
+
+Five-fold cross-validation was implemented using KFold to assess model performance across different subsets of the training data.
+
+Each model was evaluated using negative mean squared error (neg_mean_squared_error) as the scoring metric. Since GridSearchCV maximises its scoring value, negative MSE allows the algorithm to identify the parameter combination with the lowest actual MSE.
