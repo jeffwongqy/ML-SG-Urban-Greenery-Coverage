@@ -72,3 +72,16 @@ The following parameters were applied:
 - test_size = 0.2: Allocates 20% of the observations to the testing set.
 - shuffle = True: Randomly shuffles the observations before splitting to reduce ordering bias.
 - random_state = 42: Ensures reproducibility by maintaining the same train-test split whenever the code is executed.
+
+## 5. Data Standardisation
+RobustScaler was used to standardise the independent variables before model training.
+
+The dataset contains numerical features measured using different units and scales. For example, population density is measured in people per square kilometre, while nearby park area is measured in square kilometres.
+
+RobustScaler transforms the features using the median and interquartile range (IQR). This makes the transformation less sensitive to extreme values and potential outliers compared with standardisation methods based on the mean and standard deviation.
+
+The scaler was fitted using the training dataset and subsequently applied to the testing dataset.
+
+This approach prevents data leakage because information from the testing dataset is not used when calculating the scaling parameters.
+
+Although tree-based models generally do not require feature standardisation because their splitting decisions are based on feature thresholds, RobustScaler was retained to maintain a consistent preprocessing pipeline across all four models.
