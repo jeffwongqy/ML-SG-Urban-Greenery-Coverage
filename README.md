@@ -18,3 +18,23 @@ Four tree-based regression algorithms were implemented: Decision Tree, Random Fo
 - To train four tree-based regression models using GridSearchCV for hyperparameter optimisation.
 - To evaluate model performance using five-fold cross-validation, learning curves, and regression evaluation metrics.
 - To identify the best-performing regression model based on its predictive accuracy and generalisation ability.
+
+## 3. Feature Selection Using Statistical Methods
+Statistical methods were applied to identify meaningful relationships between the independent variables and greenery coverage percentage.
+
+Using statistical tests before model training helps reduce unnecessary features, improve model interpretability, and provide statistical evidence of whether a relationship exists between a predictor and the target variable.
+
+Two statistical methods were used:
+1. Pearson Correlation Test
+
+Pearson correlation was used to measure the strength and direction of the linear relationship between numerical independent variables and greenery coverage percentage.
+
+The correlation coefficient (r) indicates the strength and direction of the relationship, while the p-value determines whether the observed relationship is statistically significant.
+
+2. One-Way ANOVA Test
+One-way ANOVA was used to examine whether greenery coverage percentage differed significantly across the different planning areas.
+
+This test was appropriate because planning area is a categorical variable containing multiple groups.
+
+A significance level of 5% (p-value < 0.05) was applied. Features with p-values below 0.05 were considered statistically significant.
+
