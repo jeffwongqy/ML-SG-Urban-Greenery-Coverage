@@ -113,5 +113,26 @@ The following parameters were used:
 
 | Parameter | Value | Explanation |
 |-----------|-------|-------------|
-| cv | 5-fold | Divides the training data into five folds for cross-validation 
+| cv | 5-fold | Divides the training data into five folds for cross-validation |
+| shuffle | True | Randmises the observations before creating the folds |
+| random_state | 42 | Ensures reproducible cross-validation splits |
+| scoring | neg_mean_squared_error | Selects the [arameter combination with the lowest MSE |
+| n_jobs | 1 | Uses one processor for model training |
+| return_train_score | True | Stores training scores for comparison with validation scores |
+| verbose | 3 | Displays detailed information during hyperparameter optimisation |
+
+Five-fold cross-validation helps reduce dependence on a single training-validation split. Each observation is used for validation once and for training in the remaining four folds.
+
+### 6.2 Decision Tree Regressor 
+The following hyperparameters were evaluated: 
+
+| Hyperparameters | Values Tested | Purpose |
+| max_depth | 3, 5, 10, None | Controls the maximum depth of the decision tree.|
+| min_samples_split | 2, 5, 10 | Specifies the minimum number of observations required to split an internal node. |
+
+The best parameters identified were:
+- max_depth = None
+- min_samples_split = 10
+
+The best cross-validation score was -89.2875, equivalent to an MSE of approximately 89.2875.
 
