@@ -12,7 +12,7 @@ This project aims to develop machine learning regression models to predict urban
 Four tree-based regression algorithms were implemented: Decision Tree, Random Forest, Gradient Boosting, and Extra Trees. Statistical methods were first applied to examine the relationship between the independent variables and the target variable, greenery coverage percentage. The selected features were subsequently used to train and evaluate the four models.
 
 ## 2. Objectives
-- The main objectives of this project are:
+The main objectives of this project are:
 - To identify statistically significant features that may influence Singapore's urban greenery coverage.
 - To prepare the dataset through an appropriate train-test split and data standardisation technique.
 - To train four tree-based regression models using GridSearchCV for hyperparameter optimisation.
