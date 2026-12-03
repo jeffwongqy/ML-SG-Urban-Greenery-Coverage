@@ -124,6 +124,10 @@ The following parameters were used:
 Five-fold cross-validation helps reduce dependence on a single training-validation split. Each observation is used for validation once and for training in the remaining four folds.
 
 ### 6.2 Decision Tree Regressor 
+A Decision Tree Regressor predicts the target variable by repeatedly dividing the dataset into smaller groups based on feature values.
+
+It creates a tree-like structure consisting of decision nodes and leaf nodes. Each split aims to reduce prediction errors within the resulting groups.
+
 The following hyperparameters were evaluated: 
 
 | Hyperparameters | Values Tested | Purpose |
@@ -137,3 +141,87 @@ The best parameters identified were:
 
 The best cross-validation score was -89.2875, equivalent to an MSE of approximately 89.2875.
 
+### 6.3 Random Forest Regressor 
+Random Forest is an ensemble learning algorithm that combines predictions from multiple decision trees.
+
+Each tree is trained using a randomly selected sample of the training data and a subset of available features. The final prediction is obtained by averaging the predictions from all the individual trees.
+
+This approach reduces the variance associated with a single decision tree and generally improves model stability.
+
+| Hyperparameters | Values Tested | Purpose |
+|-----------------|---------------|---------|
+| max_depth | 5, 10, None | Controls the maximum depth of the decision tree.|
+| n_estimators | 5, 10, None | Controls the maximum depth of each tree. |
+
+The best parameters identified were:
+- n_estimators = 100
+- max_depth = 10
+
+The best cross-validation score was -47.0521, equivalent to an MSE of approximately 47.0521.
+
+### 6.4 Gradient Boosting Regressor 
+Gradient Boosting is an ensemble learning algorithm that builds decision trees sequentially.
+
+Each new tree attempts to correct the prediction errors made by the previous trees. By combining these weak learners, the model gradually improves its predictive performance.
+
+The following hyperparameters were evaluated:
+| Hyperparameters | Values Tested | Purpose |
+|-----------------|---------------|---------|
+| n_estimators | 100, 200, 300 | Determines the number of boosting stages or trees|
+| learning_rate |0.01, 0.05, 0.1 | Controls the contribution of each newly added tree to the overall prediction. |
+
+The best parameters identified were:
+- n_estimators = 200
+- learning_rate = 0.1
+
+The best cross-validation score was -42.9228, equivalent to an MSE of approximately 42.9228.
+
+### 6.5 Extra Trees Regressor
+Extra Trees, also known as Extremely Randomised Trees, is an ensemble learning algorithm that combines multiple decision trees.
+
+Unlike Random Forest, Extra Trees introduces additional randomness when selecting split thresholds. This helps create more diverse trees and can reduce model variance.
+
+The final prediction is obtained by averaging the predictions from the individual trees.
+
+The following hyperparameters were evaluated:
+| Hyperparameters | Values Tested | Purpose |
+|-----------------|---------------|---------|
+| n_estimators | 100, 200, 300 | Determines the number of trees in the ensemble. |
+| max_depth |5, 10, None | Controls the maximum depth of each tree. |
+
+The best parameters identified were:
+- n_estimators = 300
+- max_depth = None
+
+The best cross-validation score was -36.6636, equivalent to an MSE of approximately 36.6636.
+
+## 7. Model Evaluation 
+The four trained models were evaluated using learning curves and four regression evaluation metrics: Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and R-squared (R²).
+
+### 7.1 Learning Curves
+Learning curves were generated using different training sample sizes, ranging from 10% to 100% of the available training observations.
+
+The training and validation MSE were calculated using five-fold cross-validation to examine how model performance changes as the number of training observations increases.
+
+The learning curves help identify whether a model is underfitting, overfitting, or benefiting from additional training observations.
+
+
+
+
+### 7.2 Model Evaluation Results
+The following table presents the actual training and testing results obtained from the notebook.
+
+## 8. Conclusion
+This project successfully developed and evaluated four tree-based regression models to predict Singapore's urban greenery coverage percentage.
+
+Statistical feature selection was conducted using Pearson correlation and one-way ANOVA to examine the relationships between the independent variables and the target variable. Five numerical features were found to have statistically significant relationships with greenery coverage percentage. A total of six numerical features were retained in the implemented model.
+
+The dataset was divided into 80% training and 20% testing observations. RobustScaler was applied to standardise the independent variables, while GridSearchCV with five-fold cross-validation was used to optimise the hyperparameters of each regression model.
+
+Based on the testing results, Extra Trees achieved the best overall predictive performance, with an MAE of 3.6885, MSE of 32.2023, RMSE of 5.6747, and R² of 0.9533.
+
+Although Extra Trees demonstrated the strongest testing performance, its zero training error indicates that it may be overfitting the training data. Therefore, its performance should be further investigated using additional validation techniques and a more representative dataset.
+
+Overall, the results demonstrate that ensemble tree-based methods, particularly Extra Trees and Gradient Boosting, can provide strong predictive performance for this regression task.
+
+## References
