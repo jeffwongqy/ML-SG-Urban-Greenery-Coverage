@@ -3,7 +3,8 @@
 <img width="1536" height="1024" alt="Singapore Skyline with Marina Bay and Gardens" src="https://github.com/user-attachments/assets/316721ab-e3ed-4bca-a061-49858883b19a" />
 
 
-Live Predictor App: https://ml-sg-urban-greenery-coverage.streamlit.app/
+## 0. Live Predictor App:
+https://ml-sg-urban-greenery-coverage.streamlit.app/
 
 
 ## 1. Introduction
