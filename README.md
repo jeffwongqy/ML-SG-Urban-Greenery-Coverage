@@ -81,9 +81,9 @@ An 80:20 split was selected to provide sufficient observations for model trainin
 The 400 training observations allow the models to learn patterns and relationships between the independent variables and greenery coverage percentage. The remaining 100 observations are used to evaluate how accurately the trained models predict unseen data.
 
 The following parameters were applied:
-- test_size = 0.2: Allocates 20% of the observations to the testing set.
-- shuffle = True: Randomly shuffles the observations before splitting to reduce ordering bias.
-- random_state = 42: Ensures reproducibility by maintaining the same train-test split whenever the code is executed.
+- **test_size = 0.2:** Allocates 20% of the observations to the testing set.
+- **shuffle = True:** Randomly shuffles the observations before splitting to reduce ordering bias.
+- **random_state = 42:** Ensures reproducibility by maintaining the same train-test split whenever the code is executed.
 
 ## 5. Data Standardisation
 RobustScaler was used to standardise the independent variables before model training.
@@ -107,3 +107,11 @@ Four tree-based regression algorithms were trained using GridSearchCV.
 Five-fold cross-validation was implemented using KFold to assess model performance across different subsets of the training data.
 
 Each model was evaluated using negative mean squared error (neg_mean_squared_error) as the scoring metric. Since GridSearchCV maximises its scoring value, negative MSE allows the algorithm to identify the parameter combination with the lowest actual MSE.
+
+### 6.1 GridSearchCV Configuration 
+The following parameters were used: 
+
+| Parameter | Value | Explanation |
+|-----------|-------|-------------|
+| cv | 5-fold | Divides the training data into five folds for cross-validation 
+
