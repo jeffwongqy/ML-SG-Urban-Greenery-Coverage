@@ -116,7 +116,7 @@ The following parameters were used:
 | cv | 5-fold | Divides the training data into five folds for cross-validation |
 | shuffle | True | Randmises the observations before creating the folds |
 | random_state | 42 | Ensures reproducible cross-validation splits |
-| scoring | neg_mean_squared_error | Selects the [arameter combination with the lowest MSE |
+| scoring | neg_mean_squared_error | Selects the parameter combination with the lowest MSE |
 | n_jobs | 1 | Uses one processor for model training |
 | return_train_score | True | Stores training scores for comparison with validation scores |
 | verbose | 3 | Displays detailed information during hyperparameter optimisation |
