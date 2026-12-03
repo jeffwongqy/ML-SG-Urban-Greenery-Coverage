@@ -240,5 +240,3 @@ However, the perfect training performance suggests that its generalisation abili
 ## 8. Conclusion
 The project successfully developed and evaluated four tree-based regression models to predict Singapore's urban greenery coverage. Among the four models, Extra Trees achieved the best testing performance, with the lowest MAE (3.6885), MSE (32.2023), RMSE (5.6747), and highest R² (0.9533). This indicates that the model explains approximately 95.33% of the variation in greenery coverage. However, its perfect training performance suggests potential overfitting. Overall, ensemble methods demonstrated better predictive performance than a single Decision Tree, although further tuning and validation using real-world datasets could improve model reliability and generalisation.
 Overall, the results demonstrate that ensemble tree-based methods, particularly Extra Trees and Gradient Boosting, can provide strong predictive performance for this regression task.
-
-## References
