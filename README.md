@@ -40,6 +40,9 @@ A significance level of 5% (p-value < 0.05) was applied. Features with p-values 
 
 ### 3.1 Statistical Feature Selection Results
 
+|Feature | Statistical Method | Test Statistic (r/F) | p-value | Significant? | Selection |
+|--------|--------------------|----------------------|---------|--------------|-----------|
+|Planning Area | One-Way ANOVA | F = 1.0472 | 0.4039 | No | Not selected
 
 
 
