@@ -205,7 +205,16 @@ The training and validation MSE were calculated using five-fold cross-validation
 
 The learning curves help identify whether a model is underfitting, overfitting, or benefiting from additional training observations.
 
+<img width="989" height="490" alt="dt" src="https://github.com/user-attachments/assets/c982feaa-eb24-4e48-954f-a3e6c254db6f" />
 
+
+<img width="989" height="489" alt="rf" src="https://github.com/user-attachments/assets/149a1132-ce6f-4aa6-a39c-670c0455140f" />
+
+
+<img width="989" height="489" alt="gb" src="https://github.com/user-attachments/assets/504ede53-2720-4d17-9c4c-85ee545373e4" />
+
+
+<img width="989" height="489" alt="et" src="https://github.com/user-attachments/assets/6b8e5dfe-d130-4626-a032-cffffbd42ee7" />
 
 
 ### 7.2 Model Evaluation Results
