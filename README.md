@@ -127,6 +127,7 @@ Five-fold cross-validation helps reduce dependence on a single training-validati
 The following hyperparameters were evaluated: 
 
 | Hyperparameters | Values Tested | Purpose |
+|-----------------|---------------|---------|
 | max_depth | 3, 5, 10, None | Controls the maximum depth of the decision tree.|
 | min_samples_split | 2, 5, 10 | Specifies the minimum number of observations required to split an internal node. |
 
