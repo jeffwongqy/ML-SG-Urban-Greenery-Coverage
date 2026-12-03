@@ -238,16 +238,7 @@ Its R² value of 0.9533 indicates that the model explains approximately 95.33% o
 However, the perfect training performance suggests that its generalisation ability should be investigated further before relying on it for practical predictions.
 
 ## 8. Conclusion
-This project successfully developed and evaluated four tree-based regression models to predict Singapore's urban greenery coverage percentage.
-
-Statistical feature selection was conducted using Pearson correlation and one-way ANOVA to examine the relationships between the independent variables and the target variable. Five numerical features were found to have statistically significant relationships with greenery coverage percentage. A total of six numerical features were retained in the implemented model.
-
-The dataset was divided into 80% training and 20% testing observations. RobustScaler was applied to standardise the independent variables, while GridSearchCV with five-fold cross-validation was used to optimise the hyperparameters of each regression model.
-
-Based on the testing results, Extra Trees achieved the best overall predictive performance, with an MAE of 3.6885, MSE of 32.2023, RMSE of 5.6747, and R² of 0.9533.
-
-Although Extra Trees demonstrated the strongest testing performance, its zero training error indicates that it may be overfitting the training data. Therefore, its performance should be further investigated using additional validation techniques and a more representative dataset.
-
+The project successfully developed and evaluated four tree-based regression models to predict Singapore's urban greenery coverage. Among the four models, Extra Trees achieved the best testing performance, with the lowest MAE (3.6885), MSE (32.2023), RMSE (5.6747), and highest R² (0.9533). This indicates that the model explains approximately 95.33% of the variation in greenery coverage. However, its perfect training performance suggests potential overfitting. Overall, ensemble methods demonstrated better predictive performance than a single Decision Tree, although further tuning and validation using real-world datasets could improve model reliability and generalisation.
 Overall, the results demonstrate that ensemble tree-based methods, particularly Extra Trees and Gradient Boosting, can provide strong predictive performance for this regression task.
 
 ## References
