@@ -51,7 +51,7 @@ A significance level of 5% (p-value < 0.05) was applied. Features with p-values 
 | Nearby Park Area (km²) | Pearson | 0.3891 | < 0.001 | Yes | Selected |
 | Road Density (km/ km²) | Pearson | -0.3270 | < 0.001 | Yes | Selected |
 
-
+**Note:** Although distance to the nearest park was not statistically significant at the 5% level, it was retained in the actual implementation. The code removed only planning_area and land_area_km2 from the dataset.
 
 
 ### 3.2 Interpretation of Feature Selection
@@ -70,9 +70,11 @@ Although distance to the nearest park was not statistically significant, it was 
 
 The dataset was divided into training and testing sets using an 80:20 ratio.
 
-
-
-
+| Dataset | Percentage | Number of Observations | Purpose |
+|---------|------------|------------------------|---------|
+| Training Set | 80% | 400 | Train the regression models and optimise hyperparameters |
+| Testing Set | 20% | 100 | Evaluate the final models using unseen data |
+| Total | 100% | 500 | Complete dataset |
 
 An 80:20 split was selected to provide sufficient observations for model training while reserving an independent portion of the dataset for performance evaluation.
 
