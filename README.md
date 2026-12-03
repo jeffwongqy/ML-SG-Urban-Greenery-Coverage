@@ -223,7 +223,7 @@ The following table presents the actual training and testing results obtained fr
 | Model | Dataset | MAE | MSE | RMSE | R² |
 |-------|---------|-----|-----|------|----|
 | DT | Training | 2.6673 | 22.3651 | 4.7292 | 0.9706 |
-| DT | Testing | 6.1845 | 95/8615 | 9.7909 | 0.8610 |
+| DT | Testing | 6.1845 | 95.8615 | 9.7909 | 0.8610 |
 | RF | Training | 1.6197 | 6.3534 | 2.5206 | 0.9916 |
 | RF | Testing | 4.2439 | 41.0231 | 6.4049 | 0.9405 |
 | GB | Training | 1.3220 | 3.1339 | 1.7703 | 0.9959 |
