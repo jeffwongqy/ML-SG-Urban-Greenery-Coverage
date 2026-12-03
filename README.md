@@ -220,6 +220,23 @@ The learning curves help identify whether a model is underfitting, overfitting, 
 ### 7.2 Model Evaluation Results
 The following table presents the actual training and testing results obtained from the notebook.
 
+| Model | Dataset | MAE | MSE | RMSE | R² |
+|-------|---------|-----|-----|------|----|
+| DT | Training | 2.6673 | 22.3651 | 4.7292 | 0.9706 |
+| DT | Testing | 6.1845 | 95/8615 | 9.7909 | 0.8610 |
+| RF | Training | 1.6197 | 6.3534 | 2.5206 | 0.9916 |
+| RF | Testing | 4.2439 | 41.0231 | 6.4049 | 0.9405 |
+| GB | Training | 1.3220 | 3.1339 | 1.7703 | 0.9959 |
+| GB | Testing | 4.6635 | 38.5199 | 6.2064 | 0.9441 |
+| ET | Training | 0.0000 | 0.0000 | 0.0000 | 1.0000 |
+| ET | Testing | 3.6885 | 32.2023 | 5.6747 | 0.9533 | 
+
+Extra Trees was selected as the best-performing model because it achieved the lowest testing MSE, RMSE, and MAE, together with the highest testing R².
+
+Its R² value of 0.9533 indicates that the model explains approximately 95.33% of the variation in greenery coverage percentage within the testing dataset.
+
+However, the perfect training performance suggests that its generalisation ability should be investigated further before relying on it for practical predictions.
+
 ## 8. Conclusion
 This project successfully developed and evaluated four tree-based regression models to predict Singapore's urban greenery coverage percentage.
 
