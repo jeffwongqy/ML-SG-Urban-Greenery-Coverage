@@ -42,7 +42,14 @@ A significance level of 5% (p-value < 0.05) was applied. Features with p-values 
 
 |Feature | Statistical Method | Test Statistic (r/F) | p-value | Significant? | Selection |
 |--------|--------------------|----------------------|---------|--------------|-----------|
-|Planning Area | One-Way ANOVA | F = 1.0472 | 0.4039 | No | Not selected
+|Planning Area | One-Way ANOVA | F = 1.0472 | 0.4039 | No | Not selected |
+| Land Area (km²) | Pearson | 0.0321 | 0.4743 | No | Not selected |
+| Building Density (%) | Pearson | -0.2472 | < 0.001 | Yes | Selected |
+| Population Density (per km²) | Pearson | -0.1026 | 0.0218 | Yes | Selected |
+| Distance to Nearest Park (km) | Pearson | -0.0780 | 0.0814 | No | Selected*|
+| Number of Parks | Pearson | 0.8698 | < 0.001 | Yes | Selected |
+| Nearby Park Area (km²) | Pearson | 0.3891 | < 0.001 | Yes | Selected |
+| Road Density (km/ km²) | Pearson | -0.3270 | < 0.001 | Yes | Selected |
 
 
 
